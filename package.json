@@ -52,7 +52,7 @@
     "@lodder/grunt-postcss": "^3.1.1",
     "@rollup/plugin-node-resolve": "^16.0.1",
     "autoprefixer": "^10.4.21",
-    "cssnano": "^7.1.1",
+    "cssnano": "^10.1.0",
     "globals": "^16.4.0",
     "grunt": "~1.6.1",
     "grunt-contrib-clean": "^2.0.1",
