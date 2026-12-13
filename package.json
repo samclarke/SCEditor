@@ -60,7 +60,7 @@
     "grunt-contrib-concat": "~2.1.0",
     "grunt-contrib-copy": "^1.0.0",
     "grunt-contrib-less": "^3.0.0",
-    "grunt-contrib-qunit": "^10.1.1",
+    "grunt-contrib-qunit": "^11.0.0",
     "grunt-contrib-uglify": "^5.2.2",
     "grunt-eslint": "^26.0.0",
     "grunt-rollup": "^12.0.0",
